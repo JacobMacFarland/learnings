@@ -1,42 +1,25 @@
-# Learnings
+<p align="center"><img src="assets/header.svg" width="900" alt="Learnings: one idea, one diagram"></p>
 
-Short notes on things I'm learning about building software. There's one idea to a page, each with a diagram.
+<p align="center">Short notes on things I'm learning about building software.</p>
 
 ## Newest
 
 <!-- newest:start -->
-### [Check the login pass, even behind a login proxy](learnings/security/2026-12-31-check-the-login-pass-yourself.md)
-
-A login proxy protects an app only while every request goes through it. If the app also checks the signed pass, one wrong setting doesn't make it public.
-
-```mermaid
-flowchart TD
-  R["Request reaches the app"] --> P{"Has a signed pass?"}
-  P -->|No| X["403 Refused"]
-  P -->|Yes| S{"Signature matches the<br/>provider's public key?"}
-  S -->|No| X
-  S -->|Yes| A{"Made for this app,<br/>by this provider?"}
-  A -->|No| X
-  A -->|Yes| T{"Still in date?"}
-  T -->|No| X
-  T -->|Yes| O["Show the page"]
-```
+<h3 align="center"><a href="learnings/security/2026-12-31-check-the-login-pass-yourself.md">Check the login pass, even behind a login proxy</a></h3>
+<p align="center"><a href="learnings/security/2026-12-31-check-the-login-pass-yourself.md"><img src="diagrams/2026-12-31-check-the-login-pass-yourself.svg" width="420" alt="A login proxy adds a signed pass. The app checks it, then shows the page or refuses."></a></p>
+<p align="center">A login proxy protects an app only while every request goes through it. If the app also checks the signed pass, one wrong setting doesn't make it public.</p>
 <!-- newest:end -->
 
 ## All learnings
 
 <!-- index:start -->
-### Docker
-
-- [Give a secret to one container, not the whole stack](learnings/docker/2026-12-31-give-a-secret-to-one-container.md) · 2026-12-31
-
 ### Networking
 
-- [With a tunnel, HTTPS can end before your app](learnings/networking/2026-12-31-tunnel-tls-ends-at-the-edge.md) · 2026-12-31
+- **[With a tunnel, HTTPS can end before your app](learnings/networking/2026-12-31-tunnel-tls-ends-at-the-edge.md)**<br>The visitor's connection is HTTPS, but the last hop to your app is a separate connection with its own protocol. Set it to match what the app speaks.
 
 ### Security
 
-- [Check the login pass, even behind a login proxy](learnings/security/2026-12-31-check-the-login-pass-yourself.md) · 2026-12-31
+- **[Check the login pass, even behind a login proxy](learnings/security/2026-12-31-check-the-login-pass-yourself.md)**<br>A login proxy protects an app only while every request goes through it. If the app also checks the signed pass, one wrong setting doesn't make it public.
 <!-- index:end -->
 
 ## How this works

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 488" width="420" height="488" role="img" aria-label="The app checks for itself">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f0ff}
+.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#b9aee0}.k{font-size:15px;font-weight:600}
+.flow{stroke-dasharray:3 11;stroke-linecap:round;animation:f 1.4s linear infinite}
+@keyframes f{to{stroke-dashoffset:-28}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#241849"/><stop offset="1" stop-color="#0d0920"/></linearGradient>
+<linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a2a73"/><stop offset="1" stop-color="#241a4a"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c04be8"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".5"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a78bfa" opacity=".18"/></pattern>
+</defs>
+<rect x="1" y="1" width="418" height="486" rx="22" fill="url(#bg)" stroke="#6d55b8" stroke-opacity=".6"/>
+<rect x="1" y="1" width="418" height="486" rx="22" fill="url(#dots)"/>
+<text class="t" x="210.0" y="44" text-anchor="middle">The app checks for itself</text>
+<path d="M210.0 142V201" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 142V201" fill="none" stroke="#a78bfa" stroke-width="3.500"/>
+<path d="M203.0 193L210.0 202L217.0 193" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 272V292Q210.0 302 200.0 302H127.0Q117.0 302 117.0 312V343" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 272V292Q210.0 302 200.0 302H127.0Q117.0 302 117.0 312V343" fill="none" stroke="#a78bfa" stroke-width="3.500"/>
+<path d="M110.0 335L117.0 344L124.0 335" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 272V292Q210.0 302 220.0 302H293.0Q303.0 302 303.0 312V343" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 272V292Q210.0 302 220.0 302H293.0Q303.0 302 303.0 312V343" fill="none" stroke="#a78bfa" stroke-width="3.500"/>
+<path d="M296.0 335L303.0 344L310.0 335" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="74" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
+<circle cx="70" cy="108.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 95.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="104.0">Login proxy</text>
+<text class="n" x="106" y="126.0">adds a signed pass</text>
+<rect x="137.2" y="156.0" width="145.6" height="28" rx="14" fill="#1a1238" stroke="#6d55b8"/><text class="k" x="210.0" y="175.0" text-anchor="middle">request + pass</text>
+<rect x="32" y="204" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
+<circle cx="70" cy="238.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 225.0) scale(1.083)" d="M12 3l8 3v6c0 5-3.4 8-8 9-4.600-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="234.0">Your app</text>
+<text class="n" x="106" y="256.0">is the pass real, and for me?</text>
+<rect x="90.4" y="304" width="53.2" height="28" rx="14" fill="#1a1238" stroke="#6d55b8"/><text class="k" x="117.0" y="323" text-anchor="middle">Yes</text>
+<rect x="32.0" y="346" width="170.0" height="112" rx="16" fill="#12382f" stroke="#4ade80" stroke-opacity=".8"/>
+<circle cx="117.0" cy="378" r="18" fill="#4ade80" fill-opacity=".2"/><path transform="translate(105.0 366.0) scale(1.000)" d="M5 12.500l4.500 4.500L19 7.500" fill="none" stroke="#4ade80" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="117.0" y="420" text-anchor="middle">Show page</text>
+<text class="n" x="117.0" y="442" text-anchor="middle">all checks pass</text>
+<rect x="280.6" y="304" width="44.8" height="28" rx="14" fill="#1a1238" stroke="#6d55b8"/><text class="k" x="303.0" y="323" text-anchor="middle">No</text>
+<rect x="218.0" y="346" width="170.0" height="112" rx="16" fill="#431b35" stroke="#fb7185" stroke-opacity=".8"/>
+<circle cx="303.0" cy="378" r="18" fill="#fb7185" fill-opacity=".2"/><path transform="translate(291.0 366.0) scale(1.000)" d="M6.500 6.500l11 11M17.500 6.500l-11 11" fill="none" stroke="#fb7185" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="303.0" y="420" text-anchor="middle">Refuse</text>
+<text class="n" x="303.0" y="442" text-anchor="middle">any check fails</text>
+</svg>

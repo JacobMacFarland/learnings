@@ -1,0 +1,12 @@
+{
+  "title": "The app checks for itself",
+  "steps": [
+    {"icon": "cloud", "label": "Login proxy", "note": "adds a signed pass"},
+    {"icon": "shield", "label": "Your app", "note": "is the pass real, and for me?"}
+  ],
+  "links": ["request + pass"],
+  "fork": [
+    {"label": "Show page", "note": "all checks pass", "good": true},
+    {"label": "Refuse", "note": "any check fails", "good": false}
+  ]
+}

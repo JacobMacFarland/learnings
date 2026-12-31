@@ -1,0 +1,11 @@
+{
+  "title": "Three hops, not one",
+  "steps": [
+    {"icon": "user", "label": "Visitor", "note": "sees the padlock"},
+    {"icon": "cloud", "label": "Tunnel provider", "note": "holds the certificate"},
+    {"icon": "plug", "label": "Connector", "note": "runs beside your app"},
+    {"icon": "app", "label": "Your app", "note": "speaks plain HTTP"}
+  ],
+  "links": ["HTTPS", "encrypted tunnel", "must be HTTP here"],
+  "highlight": 2
+}

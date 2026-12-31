@@ -2,13 +2,7 @@
 
 > The visitor's connection is HTTPS, but the last hop to your app is a separate connection with its own protocol. Set it to match what the app speaks.
 
-```mermaid
-flowchart LR
-  V["Visitor's browser"] -->|"HTTPS"| E["Tunnel provider's edge<br/>holds the certificate"]
-  C["Tunnel connector<br/>runs beside the app"] ==>|"Encrypted tunnel<br/>opened from inside"| E
-  C -->|"Set to HTTP: works"| A["App<br/>speaks plain HTTP"]
-  C -.->|"Set to HTTPS: handshake fails"| A
-```
+<p align="center"><img src="../../diagrams/2026-12-31-tunnel-tls-ends-at-the-edge.svg" width="420" alt="Visitor to tunnel provider over HTTPS, encrypted tunnel to the connector, then plain HTTP to the app."></p>
 
 A tunnel lets you publish an app without opening a port on your router. A small connector runs beside the app and dials *out* to the provider. Visitors reach the provider, and their requests come back down that connection.
 

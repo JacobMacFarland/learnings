@@ -18,10 +18,10 @@ def pages():
             sys.exit(f"{path.relative_to(ROOT)}: name it YYYY-MM-DD-short-name.md")
         text = path.read_text()
         title = re.match(r"# (.+)\n", text)
-        diagram = re.search(r"```mermaid\n.*?\n```", text, re.S)
+        diagram = re.search(rf'<img src="\.\./\.\./(diagrams/{re.escape(path.stem)}\.svg)" width="420" alt="([^"]+)">', text)
         summary = re.search(r"^> (.+)$", text, re.M)
-        if not (title and diagram and summary):
-            sys.exit(f"{path.relative_to(ROOT)}: needs a '# title', a '> one-line summary' and a mermaid diagram")
+        if not (title and diagram and summary and (ROOT / diagram[1]).exists()):
+            sys.exit(f"{path.relative_to(ROOT)}: needs a '# title', a '> one-line summary' and its diagram")
         found.append(
             {
                 "date": match[1],
@@ -29,7 +29,7 @@ def pages():
                 "path": path.relative_to(ROOT).as_posix(),
                 "title": title[1],
                 "summary": summary[1],
-                "diagram": diagram[0],
+                "diagram": f'<img src="{diagram[1]}" width="420" alt="{diagram[2]}">',
             }
         )
     return sorted(sorted(found, key=lambda p: p["title"]), key=lambda p: p["date"], reverse=True)
@@ -49,12 +49,14 @@ def main():
     readme = fill(
         readme,
         "newest",
-        f"### [{newest['title']}]({newest['path']})\n\n{newest['summary']}\n\n{newest['diagram']}",
+        f"""<h3 align="center"><a href="{newest['path']}">{newest['title']}</a></h3>
+<p align="center"><a href="{newest['path']}">{newest['diagram']}</a></p>
+<p align="center">{newest['summary']}</p>""",
     )
     index = []
     for topic in sorted({p["topic"] for p in every}):
         index.append(f"### {topic.replace('-', ' ').capitalize()}\n")
-        index += [f"- [{p['title']}]({p['path']}) · {p['date']}" for p in every if p["topic"] == topic]
+        index += [f"- **[{p['title']}]({p['path']})**<br>{p['summary']}" for p in every if p["topic"] == topic]
         index.append("")
     readme = fill(readme, "index", "\n".join(index).rstrip())
     (ROOT / "README.md").write_text(readme)

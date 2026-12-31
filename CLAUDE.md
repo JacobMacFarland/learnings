@@ -16,15 +16,24 @@ This repository is public. Push straight to `main`, with no pull request.
 ### Draft it
 
 1. Pull `main`. Take the top idea in `IDEAS.md` that hasn't been offered yet. Prefer ideas like the ones the owner has kept, and avoid ones like those they turned down.
-2. Write `learnings/<topic>/YYYY-MM-DD-short-name.md` without committing it. Reuse a topic folder when one fits. Copy the shape of an existing page: `# title`, a one-line `> summary`, one Mermaid diagram, a short explanation, and a link to official documentation. Lead with something surprising or useful, not background. Keep it under about 400 words, in plain words. Never invent personal stories.
+2. Write `learnings/<topic>/YYYY-MM-DD-short-name.md` without committing it. Reuse a topic folder when one fits. Copy the shape of an existing page: `# title`, a one-line `> summary`, one diagram, a short explanation, and a link to official documentation. Lead with something surprising or useful, not background. Keep it under about 400 words, in plain words. Never invent personal stories.
 3. Check the facts and confirm that the link exists with a web search, because documentation sites may be blocked. A new official site has to be added to `PUBLIC_DOCS` in `scripts/check_private.py`.
-4. Run `scripts/check_diagrams.sh <temporary folder> <new page>` and look at the diagram, then `scripts/check_private.py`.
-5. Show the owner the whole page and its diagram, and ask whether to save it.
+4. Write `diagrams/<same name as the page>.json` and run `scripts/draw.py`. Then run `node scripts/preview.js <temporary folder> <new diagram.svg>`, look at the picture, and run `scripts/check_private.py`.
+5. Show the owner the whole page and the diagram as a picture, and ask whether to save it.
+
+### Diagrams
+
+The owner wants diagrams that look polished and are easy to read at a glance, including on a phone.
+
+- One idea in 3 to 5 boxes, top to bottom. Details belong in the text or a table.
+- Short, plain labels. `scripts/draw.py` refuses text that's too long: shorten it rather than raising a limit.
+- Use `highlight` for the one link the page is about.
+- Keep the purple style that `scripts/draw.py` draws. If an idea needs another shape, add it there in the same style and size.
 
 ### After they answer
 
 - **Yes:** remove the idea from `IDEAS.md`, run `scripts/update.py` to rebuild the README (don't edit between its markers by hand), run `scripts/check_private.py`, then commit and push to `main`.
 - **Changes:** make them and show it again.
-- **No:** delete the draft and remove the idea from `IDEAS.md`. Offer another if they want one.
+- **No:** delete the draft and its diagram, and remove the idea from `IDEAS.md`. Offer another if they want one.
 
 If fewer than 5 ideas are left, add some that aren't covered yet.
