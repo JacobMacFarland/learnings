@@ -27,6 +27,16 @@ This repository is public, and that includes its branches and pull requests.
 4. Write `diagrams/<same name as the page>.json` and run `scripts/draw.py`. Then run `node scripts/preview.js <temporary folder> <new diagram.svg>`, look at the picture, and run `scripts/check_private.py`.
 5. Show the owner the whole page and the diagram as a picture, and ask whether to save it.
 
+### Wording
+
+Write the way you'd explain it to a friend who's learning this.
+
+- Say "you" and "your app", use contractions, and explain any jargon in a few words.
+- Say who does what: "the tunnel makes the call", not "the connection is initiated".
+- Make each point once. Leave out slogans, summaries, and bold labels on every bullet.
+- Keep facts, code and warnings exact. Simpler never means less correct.
+- If the `humanize-writing` skill is available, run the draft through it before showing it.
+
 ### Diagrams
 
 The owner wants diagrams that look polished and are easy to read at a glance, including on a phone.

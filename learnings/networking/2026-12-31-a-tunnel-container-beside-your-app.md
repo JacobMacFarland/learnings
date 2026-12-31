@@ -1,10 +1,10 @@
 # Put a home app online without opening a port
 
-> Run a small tunnel container beside your app. It dials out to the tunnel provider, and visits come back down that connection.
+> Run a small tunnel container next to your app. It calls out to the tunnel provider, and visitors come back through that same connection.
 
 <p align="center"><img src="../../diagrams/2026-12-31-a-tunnel-container-beside-your-app.svg" width="420" alt="A visitor reaches the tunnel provider over HTTPS. The visit comes down a tunnel to the tunnel container, then over HTTP to the app container."></p>
 
-Your router blocks connections coming *in*, but allows ones going *out*. A tunnel uses that. The connection starts inside your network, so there's no port to open and your home address stays out of public DNS.
+Your router won't let strangers in, but it does let you call out. So the tunnel makes the call, from inside your network. You don't have to open a port, and your home address stays out of public DNS.
 
 ## The Docker part
 
@@ -18,17 +18,17 @@ services:
     env_file: tunnel.env      # the secret that says which tunnel this is
 ```
 
-Compose puts both containers on one private network, where each can reach the other by its service name. So the tunnel's target is `web:8080`.
+Compose puts both containers on one private network, where they can find each other by service name. That's why you point the tunnel at `web:8080`.
 
 ## Three things that trip people up
 
-- **`localhost` is the wrong target.** Inside the tunnel container, `localhost` means the tunnel container itself. Use the service name.
-- **The tunnel doesn't need `ports:`.** That setting is for reaching a container from the host machine. Containers on the same network don't use it.
-- **HTTP or HTTPS has to match the app.** HTTPS for visitors ends at the provider. If the app speaks plain HTTP, set the last hop to HTTP, or you'll see `tls: first record does not look like a TLS handshake`.
+- Don't point the tunnel at `localhost`. Inside the tunnel container, that means the tunnel container itself. Use the service name.
+- The tunnel doesn't need `ports:`. That's for reaching a container from the host machine, and containers on the same network don't use it.
+- Match HTTP or HTTPS to what your app speaks. The visitor's HTTPS ends at the provider, so if your app speaks plain HTTP, set the last hop to HTTP. Otherwise you'll see `tls: first record does not look like a TLS handshake`.
 
 ## A tunnel isn't a login
 
-It makes the app reachable, by everyone. If it's private, put a login in front, and [check the login pass in the app too](../security/2026-12-31-check-the-login-pass-yourself.md).
+Once it's running, everyone can reach your app. If the app is private, put a login in front of it, and [check the login pass in the app too](../security/2026-12-31-check-the-login-pass-yourself.md).
 
 ## Read more
 
