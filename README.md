@@ -43,21 +43,8 @@ flowchart TD
 - [Check the login pass, even behind a login proxy](learnings/security/2026-12-31-check-the-login-pass-yourself.md) · 2026-12-31
 <!-- index:end -->
 
-## Visitors
-
-<!-- visits:start -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="visits/chart-dark.svg">
-  <img alt="Unique visitors a day over the last 30 days" src="visits/chart-light.svg">
-</picture>
-
-**0** unique visitors in the last 14 days · **0** page views since 2026-12-31 · updated 2026-12-31 (UTC)
-
-[Every day's numbers](visits/daily.csv)
-<!-- visits:end -->
-
 ## How this works
 
-Once a day, a scheduled [Claude](https://github.com/anthropics/claude-code) session writes the new page and its diagram, and saves GitHub's visitor counts, which GitHub itself keeps for only 14 days. The pages are AI-written, so check anything important against the links on each page. Every example is made up.
+Once a day, a scheduled [Claude](https://github.com/anthropics/claude-code) session writes the new page and its diagram. The pages are AI-written, so check anything important against the links on each page. Every example is made up.
 
 Ideas for future pages are in [IDEAS.md](IDEAS.md).

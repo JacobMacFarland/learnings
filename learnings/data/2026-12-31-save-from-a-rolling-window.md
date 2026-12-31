@@ -16,8 +16,6 @@ flowchart TD
 
 Plenty of services keep only a recent window: the last 100 items, or the last 14 days. To see further back, you have to save each item before it falls out.
 
-This repo does it too. GitHub shows visitor counts for 14 days, so a daily job adds them to [a file](../../visits/daily.csv).
-
 ## How often to check
 
 Take the shortest time in which the window could fill up, and check several times within it. If 100 items is the limit and a busy day makes 40, a daily check leaves room for a missed one.
@@ -34,4 +32,4 @@ Once an item leaves the window, it can't be downloaded again. Back up the databa
 
 ## Read more
 
-- [Repository traffic on GitHub](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-traffic-to-a-repository)
+- [Primary keys and unique constraints in SQLite](https://www.sqlite.org/lang_createtable.html)
