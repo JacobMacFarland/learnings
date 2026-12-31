@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draw diagrams/<name>.svg from each diagrams/<name>.json, plus the header picture.
+"""Draw diagrams/<name>.svg from each diagrams/<name>.json.
 
 {
   "title": "Short title",
@@ -147,34 +147,10 @@ def diagram(spec, name):
     )
 
 
-def header():
-    w, h, cx, cy = 900, 280, 690, 140
-    rings = "".join(
-        f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{c}" stroke-width="{sw}" stroke-dasharray="{dash}" stroke-linecap="round" opacity="{o}">'
-        f'<animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="{turn} {cx} {cy}" dur="{s}s" repeatCount="indefinite"/></circle>'
-        for r, c, sw, dash, o, turn, s in (
-            (112, "#7c93bd", 2, "2 12", 0.7, 360, 90), (92, "#2563eb", 8, "230 60 150 138", 0.9, -360, 70),
-            (72, "#16a34a", 6, "90 40", 0.8, 360, 50), (54, "#f59e0b", 9, "4 7", 0.9, -360, 80),
-        )
-    )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Learnings: one idea, one diagram">
-<style>{STYLE}</style>{DEFS}
-<clipPath id="clip"><rect width="{w}" height="{h}" rx="26"/></clipPath><g clip-path="url(#clip)">
-<rect width="{w}" height="{h}" fill="url(#bg)"/><rect width="{w}" height="{h}" fill="url(#dots)"/>
-{rings}
-<circle cx="{cx}" cy="{cy}" r="36" fill="#ef4444"/>
-<path transform="translate({cx - 27} {cy - 27}) scale(2.250)" d="M9 18h6M10 21h4M8.500 15c-1.700-1.200-2.700-3-2.700-5a6.200 6.200 0 0 1 12.400 0c0 2-1 3.800-2.700 5z" fill="none" stroke="#fff" stroke-width="1.500" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="54" y="146" style="font-size:88px;font-weight:800;letter-spacing:-3px">Learnings</text>
-{"".join(f'<rect x="{58 + i * 40}" y="170" width="32" height="6" rx="3" fill="{c}"/>' for i, c in enumerate(("#2563eb", "#7c3aed", "#ef4444", "#f59e0b", "#16a34a")))}
-<text x="56" y="222" style="font-size:33px;fill:#4b5a72">One idea. One diagram.</text></g><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="25" fill="none" stroke="#c9d6ec"/></svg>
-"""
-
-
 def main():
     for path in sorted((ROOT / "diagrams").glob("*.json")):
         path.with_suffix(".svg").write_text(diagram(json.loads(path.read_text()), path.name))
         print(f"drew {path.with_suffix('.svg').name}")
-    (ROOT / "assets/header.svg").write_text(header())
 
 
 if __name__ == "__main__":
