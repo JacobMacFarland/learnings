@@ -1,0 +1,29 @@
+{
+  "title": "My Halo stats, end to end",
+  "height": 904,
+  "headings": [
+    {"label": "Viewing", "x": 108, "lane": "view"},
+    {"label": "Collecting", "x": 292, "lane": "collect"}
+  ],
+  "zone": {"label": "Docker, on my home computer", "at": [10, 382, 400, 446]},
+  "boxes": [
+    {"icon": "user", "label": "My phone", "note": ["opens the page's web", "address"], "at": [22, 108, 172, 90]},
+    {"icon": "cloud", "label": "Cloudflare", "note": ["Access: checks it's me", "Tunnel: sends me on"], "at": [22, 256, 172, 90]},
+    {"icon": "plug", "label": "cloudflared", "note": ["holds the tunnel open", "to Cloudflare"], "at": [22, 404, 172, 90]},
+    {"icon": "app", "label": "Web server", "note": ["checks the login pass,", "builds the stats page"], "at": [22, 552, 172, 90]},
+    {"icon": "key", "label": "Sign-in", "note": ["Microsoft, Xbox Live,", "XSTS, then Halo"], "at": [206, 108, 172, 90]},
+    {"icon": "cloud", "label": "Halo APIs", "note": ["one for MCC and", "one for Infinite"], "at": [206, 256, 172, 90]},
+    {"icon": "repeat", "label": "Collector", "note": ["wakes up every two", "hours, asks Halo for", "my latest matches,", "and saves the ones", "it hasn't seen yet"], "at": [206, 404, 172, 154]},
+    {"icon": "database", "label": "Database", "note": ["SQLite, with every match saved so far.", "Copied to a backup once a day"], "at": [22, 700, 356, 92]}
+  ],
+  "wires": [
+    {"lane": "collect", "points": [[378, 450], [396, 450], [396, 153], [380, 153]], "number_at": [396, 301]},
+    {"lane": "collect", "points": [[292, 404], [292, 348]], "number_at": [292, 374]},
+    {"lane": "collect", "points": [[292, 558], [292, 698]], "number_at": [292, 626]},
+    {"lane": "view", "points": [[108, 198], [108, 254]], "number_at": [108, 224]},
+    {"lane": "view", "points": [[108, 346], [108, 402]], "number_at": [108, 372]},
+    {"lane": "view", "points": [[108, 494], [108, 550]], "number_at": [108, 520]},
+    {"lane": "view", "points": [[108, 642], [108, 698]], "number_at": [108, 668]}
+  ],
+  "caption": ["The two sides only meet at the database,", "so the web server never talks to Halo."]
+}
