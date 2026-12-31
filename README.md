@@ -15,7 +15,7 @@
 <!-- index:start -->
 ### Networking
 
-- **[With a tunnel, HTTPS can end before your app](learnings/networking/2026-12-31-tunnel-tls-ends-at-the-edge.md)**<br>The visitor's connection is HTTPS, but the last hop to your app is a separate connection with its own protocol. Set it to match what the app speaks.
+- **[Put a home app online without opening a port](learnings/networking/2026-12-31-a-tunnel-container-beside-your-app.md)**<br>Run a small tunnel container beside your app. It dials out to the tunnel provider, and visits come back down that connection.
 
 ### Security
 

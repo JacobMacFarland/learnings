@@ -1,0 +1,11 @@
+{
+  "title": "How a visit reaches the app",
+  "steps": [
+    {"icon": "user", "label": "Visitor", "note": "opens your web address"},
+    {"icon": "cloud", "label": "Tunnel provider", "note": "answers for that address"},
+    {"icon": "plug", "label": "Tunnel container", "note": "dials out, opens no ports"},
+    {"icon": "app", "label": "App container", "note": "found by its service name"}
+  ],
+  "links": ["HTTPS", "tunnel, dialed outward", "HTTP to web:8080"],
+  "highlight": 1
+}
