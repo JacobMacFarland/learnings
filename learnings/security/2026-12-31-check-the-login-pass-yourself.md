@@ -1,10 +1,10 @@
 # Check the login pass, even behind a login proxy
 
-> A login proxy protects an app only while every request goes through it. If the app also checks the signed pass, one wrong setting doesn't make it public.
+> A login proxy only protects your app if every request goes through it. Have the app check the pass too, and one wrong setting won't make it public.
 
 <p align="center"><img src="../../diagrams/2026-12-31-check-the-login-pass-yourself.svg" width="420" alt="A login proxy adds a signed pass. The app checks it, then shows the page or refuses."></p>
 
-A login proxy signs people in, then forwards their requests with a signed token (a JWT) in a header. It's tempting to stop there. But if someone turns off the login rule, or finds a route around the proxy, the app has no idea.
+A login proxy signs people in, then passes their requests to your app with a signed token (a JWT) in a header. It's tempting to stop there. But if someone turns off the login rule, or finds a way around the proxy, your app has no idea.
 
 ## What to check
 
@@ -15,12 +15,12 @@ A login proxy signs people in, then forwards their requests with a signed token 
 | Issuer (`iss`) | A real token from someone else's account |
 | Expiry (`exp`) | An old token being used again |
 
-Audience is the easy one to forget. Without it, a pass for any other app behind the same login would work on this one.
+Audience is the easy one to forget. If you skip it, a pass for any other app behind the same login works on yours too.
 
 ## Two habits
 
-- **Fix the algorithm in your code**, such as `algorithms=["RS256"]`. Never use the one named in the token, because the sender chose it.
-- **Refuse when unsure.** If the settings are missing or the keys can't be fetched, answer 403 rather than letting the request in.
+- Choose the algorithm in your code, such as `algorithms=["RS256"]`. The token names one too, but never use that, because whoever sent the token picked it.
+- If you're not sure, say no. When the settings are missing or you can't fetch the keys, answer 403 instead of letting the request in.
 
 ## Read more
 
