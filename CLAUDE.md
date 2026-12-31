@@ -11,9 +11,20 @@ This repository is public. Push straight to `main`, with no pull request.
 
 ## Daily page
 
-1. Pull `main`. If a page dated today (UTC) exists, don't write another. Stop there.
-2. Take the top idea in `IDEAS.md` and remove it. If fewer than 5 are left, add some that aren't covered yet.
-3. Write `learnings/<topic>/YYYY-MM-DD-short-name.md`. Reuse a topic folder when one fits. Copy the shape of an existing page: `# title`, a one-line `> summary`, one Mermaid diagram, a short explanation, and a link to official documentation. Check the facts and confirm that the link exists with a web search, because documentation sites may be blocked. A new official site has to be added to `PUBLIC_DOCS` in `scripts/check_private.py`. Keep it under about 400 words, in plain words. Never invent personal stories.
-4. Run `scripts/update.py`. It rebuilds the README. Don't edit between its markers by hand.
-5. Run `scripts/check_diagrams.sh <temporary folder> <new page>` and look at the new diagram, then `scripts/check_private.py`.
-6. Commit and push to `main`. If a check fails and can't be fixed, don't push the page. Say what went wrong.
+**Never commit or push a learning until the owner says yes to that one.** Silence isn't a yes, and a yes covers only the page they were shown.
+
+### Draft it
+
+1. Pull `main`. Take the top idea in `IDEAS.md` that hasn't been offered yet. Prefer ideas like the ones the owner has kept, and avoid ones like those they turned down.
+2. Write `learnings/<topic>/YYYY-MM-DD-short-name.md` without committing it. Reuse a topic folder when one fits. Copy the shape of an existing page: `# title`, a one-line `> summary`, one Mermaid diagram, a short explanation, and a link to official documentation. Lead with something surprising or useful, not background. Keep it under about 400 words, in plain words. Never invent personal stories.
+3. Check the facts and confirm that the link exists with a web search, because documentation sites may be blocked. A new official site has to be added to `PUBLIC_DOCS` in `scripts/check_private.py`.
+4. Run `scripts/check_diagrams.sh <temporary folder> <new page>` and look at the diagram, then `scripts/check_private.py`.
+5. Show the owner the whole page and its diagram, and ask whether to save it.
+
+### After they answer
+
+- **Yes:** remove the idea from `IDEAS.md`, run `scripts/update.py` to rebuild the README (don't edit between its markers by hand), run `scripts/check_private.py`, then commit and push to `main`.
+- **Changes:** make them and show it again.
+- **No:** delete the draft and remove the idea from `IDEAS.md`. Offer another if they want one.
+
+If fewer than 5 ideas are left, add some that aren't covered yet.

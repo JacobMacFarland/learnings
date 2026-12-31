@@ -1,6 +1,6 @@
 # Learnings
 
-Short notes on things I'm learning about building software. There's one idea to a page, each with a diagram, and a new one every day.
+Short notes on things I'm learning about building software. There's one idea to a page, each with a diagram.
 
 ## Newest
 
@@ -26,10 +26,6 @@ flowchart TD
 ## All learnings
 
 <!-- index:start -->
-### Data
-
-- [Saving data from an API that forgets](learnings/data/2026-12-31-save-from-a-rolling-window.md) · 2026-12-31
-
 ### Docker
 
 - [Give a secret to one container, not the whole stack](learnings/docker/2026-12-31-give-a-secret-to-one-container.md) · 2026-12-31
@@ -45,6 +41,6 @@ flowchart TD
 
 ## How this works
 
-Once a day, a scheduled [Claude](https://github.com/anthropics/claude-code) session writes the new page and its diagram. The pages are AI-written, so check anything important against the links on each page. Every example is made up.
+[Claude](https://github.com/anthropics/claude-code) drafts a page and its diagram each day, and I choose which ones to keep. The pages are AI-written, so check anything important against the links on each page. Every example is made up.
 
 Ideas for future pages are in [IDEAS.md](IDEAS.md).

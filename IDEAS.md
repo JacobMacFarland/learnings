@@ -1,6 +1,6 @@
 # Ideas for future pages
 
-The daily page takes the top idea and removes it from this list. Add or reorder them freely.
+The daily draft takes the top idea. It leaves this list once the page is saved or turned down. Add or reorder them freely.
 
 - Security: signing in on a device with no browser (the OAuth device code flow)
 - Data: copying a live SQLite database safely
