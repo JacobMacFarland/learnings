@@ -28,7 +28,7 @@ The owner wants diagrams that look polished and are easy to read at a glance, in
 - One idea in 3 to 5 boxes, top to bottom. Details belong in the text or a table.
 - Short, plain labels. `scripts/draw.py` refuses text that's too long: shorten it rather than raising a limit.
 - Use `highlight` for the one link the page is about.
-- Keep the purple style that `scripts/draw.py` draws. If an idea needs another shape, add it there in the same style and size.
+- Keep the light, colorful style that `scripts/draw.py` draws. Color has a meaning there (people blue, internet purple, connections orange, apps green, data teal, security gold, stop red), so pick the icon that says what the box is. If an idea needs another shape, add it there in the same style and size.
 
 ### After they answer
 

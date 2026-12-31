@@ -1,40 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 562" width="420" height="562" role="img" aria-label="Three hops, not one">
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f4f0ff}
-.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#b9aee0}.k{font-size:15px;font-weight:600}
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#172033}
+.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#4b5a72}.k{font-size:15px;font-weight:600}.w{fill:#fff}
 .flow{stroke-dasharray:3 11;stroke-linecap:round;animation:f 1.4s linear infinite}
 @keyframes f{to{stroke-dashoffset:-28}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#241849"/><stop offset="1" stop-color="#0d0920"/></linearGradient>
-<linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#3a2a73"/><stop offset="1" stop-color="#241a4a"/></linearGradient>
-<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#c04be8"/></linearGradient>
-<radialGradient id="glow"><stop stop-color="#8b5cf6" stop-opacity=".5"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a78bfa" opacity=".18"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7c93bd" opacity=".22"/></pattern>
 </defs>
-<rect x="1" y="1" width="418" height="560" rx="22" fill="url(#bg)" stroke="#6d55b8" stroke-opacity=".6"/>
+<rect x="1" y="1" width="418" height="560" rx="22" fill="url(#bg)" stroke="#c9d6ec"/>
 <rect x="1" y="1" width="418" height="560" rx="22" fill="url(#dots)"/>
 <text class="t" x="210.0" y="44" text-anchor="middle">Three hops, not one</text>
-<path d="M210.0 142V201" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 142V201" fill="none" stroke="#a78bfa" stroke-width="3.500"/>
-<path d="M203.0 193L210.0 202L217.0 193" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M210.0 272V331" fill="none" stroke="#a78bfa" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 272V331" fill="none" stroke="#a78bfa" stroke-width="3.500"/>
-<path d="M203.0 323L210.0 332L217.0 323" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M210.0 402V461" fill="none" stroke="#e29bff" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 402V461" fill="none" stroke="#e29bff" stroke-width="3.500"/>
-<path d="M203.0 453L210.0 462L217.0 453" fill="none" stroke="#e29bff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="32" y="74" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
-<circle cx="70" cy="108.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 95.0) scale(1.083)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.5-6 8-6s8 2 8 6" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 142V201" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 142V201" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
+<path d="M203.0 193L210.0 202L217.0 193" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 272V331" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 272V331" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
+<path d="M203.0 323L210.0 332L217.0 323" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 402V461" fill="none" stroke="#5b4bea" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 402V461" fill="none" stroke="#5b4bea" stroke-width="3.500"/>
+<path d="M203.0 453L210.0 462L217.0 453" fill="none" stroke="#5b4bea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="74" width="356" height="68" rx="16" fill="#e8f0ff" stroke="#2563eb" stroke-width="1.500"/>
+<circle cx="70" cy="108.0" r="22" fill="#2563eb"/><path transform="translate(57.0 95.0) scale(1.083)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.5-6 8-6s8 2 8 6" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="l" x="106" y="104.0">Visitor</text>
 <text class="n" x="106" y="126.0">sees the padlock</text>
-<rect x="175.0" y="156.0" width="70.0" height="28" rx="14" fill="#1a1238" stroke="#6d55b8"/><text class="k" x="210.0" y="175.0" text-anchor="middle">HTTPS</text>
-<rect x="32" y="204" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
-<circle cx="70" cy="238.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 225.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175.0" y="156.0" width="70.0" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="175.0" text-anchor="middle">HTTPS</text>
+<rect x="32" y="204" width="356" height="68" rx="16" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
+<circle cx="70" cy="238.0" r="22" fill="#7c3aed"/><path transform="translate(57.0 225.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="l" x="106" y="234.0">Tunnel provider</text>
 <text class="n" x="106" y="256.0">holds the certificate</text>
-<rect x="128.8" y="286.0" width="162.4" height="28" rx="14" fill="#1a1238" stroke="#6d55b8"/><text class="k" x="210.0" y="305.0" text-anchor="middle">encrypted tunnel</text>
-<rect x="32" y="334" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
-<circle cx="70" cy="368.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 355.0) scale(1.083)" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="128.8" y="286.0" width="162.4" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="305.0" text-anchor="middle">encrypted tunnel</text>
+<rect x="32" y="334" width="356" height="68" rx="16" fill="#fff0e2" stroke="#c2570c" stroke-width="1.500"/>
+<circle cx="70" cy="368.0" r="22" fill="#c2570c"/><path transform="translate(57.0 355.0) scale(1.083)" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="l" x="106" y="364.0">Connector</text>
 <text class="n" x="106" y="386.0">runs beside your app</text>
-<rect x="124.6" y="416.0" width="170.8" height="28" rx="14" fill="url(#hot)" stroke="#e9c4ff"/><text class="k" x="210.0" y="435.0" text-anchor="middle">must be HTTP here</text>
-<rect x="32" y="464" width="356" height="68" rx="16" fill="url(#box)" stroke="#8b72e0" stroke-opacity=".7"/>
-<circle cx="70" cy="498.0" r="22" fill="#8b5cf6" fill-opacity=".28"/><path transform="translate(57.0 485.0) scale(1.083)" d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01" fill="none" stroke="#d9ccff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="124.6" y="416.0" width="170.8" height="28" rx="14" fill="url(#hot)" stroke="none"/><text class="k w" x="210.0" y="435.0" text-anchor="middle">must be HTTP here</text>
+<rect x="32" y="464" width="356" height="68" rx="16" fill="#e6f8ec" stroke="#15803d" stroke-width="1.500"/>
+<circle cx="70" cy="498.0" r="22" fill="#15803d"/><path transform="translate(57.0 485.0) scale(1.083)" d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="l" x="106" y="494.0">Your app</text>
 <text class="n" x="106" y="516.0">speaks plain HTTP</text>
 </svg>
