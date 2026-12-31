@@ -1,8 +1,4 @@
-<p align="center"><img src="assets/header.svg" width="900" alt="Learnings: one idea, one diagram"></p>
-
-<p align="center">Short notes on things I'm learning about building software.</p>
-
-## Learnings
+# Learnings
 
 <!-- index:start -->
 - **[Have your app check who's logged in, too](learnings/security/2026-12-31-check-the-login-pass-yourself.md)** · Dec 31, 2026<br>If the login in front of your app ever gets turned off by mistake, this keeps strangers out.
