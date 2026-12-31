@@ -1,12 +1,13 @@
 {
-  "title": "The app checks for itself",
+  "title": "Why your app should check too",
   "steps": [
-    {"icon": "cloud", "label": "Login proxy", "note": "signs you in, adds a pass"},
-    {"icon": "shield", "label": "Your app", "note": "is the pass real, and for me?"}
+    {"icon": "cloud", "label": "Login proxy", "note": ["signs people in, then adds a", "signed pass to their request"]},
+    {"icon": "shield", "label": "Your app", "note": ["Is there a pass? Is it real,", "and meant for this app?"]}
   ],
-  "links": ["request + pass"],
+  "links": ["request arrives"],
   "fork": [
-    {"label": "Show page", "note": "all checks pass", "good": true},
-    {"label": "Refuse", "note": "any check fails", "good": false}
-  ]
+    {"label": "Show page", "note": "the pass is good", "good": true},
+    {"label": "Refuse", "note": "missing or bad pass", "good": false}
+  ],
+  "caption": ["Someone who gets around the login", "has no pass, so they're still kept out."]
 }

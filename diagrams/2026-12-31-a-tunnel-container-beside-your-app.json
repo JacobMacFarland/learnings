@@ -1,11 +1,13 @@
 {
-  "title": "How a visit reaches the app",
+  "title": "How visitors get past your router",
   "steps": [
     {"icon": "user", "label": "Visitor", "note": "opens your web address"},
-    {"icon": "cloud", "label": "Tunnel provider", "note": "answers for that address"},
-    {"icon": "plug", "label": "Tunnel container", "note": "dials out, opens no ports"},
-    {"icon": "app", "label": "App container", "note": "found by its service name"}
+    {"icon": "cloud", "label": "Tunnel provider", "note": ["your web address leads here,", "not to your home"]},
+    {"icon": "plug", "label": "Tunnel program", "note": ["called the provider first, and", "keeps that line open"]},
+    {"icon": "app", "label": "Your app", "note": ["answers, and the reply goes", "back the same way"]}
   ],
-  "links": ["HTTPS", "tunnel, dialed outward", "HTTP to web:8080"],
-  "highlight": 1
+  "links": ["asks for a page", "sent down the open line", "passed to your app"],
+  "highlight": 1,
+  "zone": {"from": 2, "label": "Behind your router"},
+  "caption": ["Your router never has to let anyone in,", "because the call started from inside."]
 }

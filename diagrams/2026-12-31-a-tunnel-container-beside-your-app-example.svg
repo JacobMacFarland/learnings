@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 904" width="420" height="904" role="img" aria-label="My Halo stats, end to end">
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#172033}
+.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#4b5a72}.k{font-size:15px;font-weight:600}.w{fill:#fff}.c{font-size:16px;font-weight:600}.b{font-size:15px;font-weight:700}
+.flow{stroke-dasharray:3 11;stroke-linecap:round;animation:f 1.4s linear infinite}
+@keyframes f{to{stroke-dashoffset:-28}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7c93bd" opacity=".22"/></pattern>
+</defs>
+<rect x="1" y="1" width="418" height="902" rx="22" fill="url(#bg)" stroke="#c9d6ec"/>
+<rect x="1" y="1" width="418" height="902" rx="22" fill="url(#dots)"/>
+<text class="t" x="210.0" y="44" text-anchor="middle">My Halo stats, end to end</text>
+<rect x="10" y="382" width="400" height="446" rx="20" fill="#172033" fill-opacity=".045" stroke="#4b5a72" stroke-width="1.500" stroke-dasharray="6 5"/>
+<text class="k" x="210.0" y="815" text-anchor="middle">Docker, on my home computer</text>
+<rect x="30" y="66" width="156" height="28" rx="14" fill="#2563eb"/>
+<text class="k w" x="108" y="85" text-anchor="middle">Viewing</text>
+<rect x="214" y="66" width="156" height="28" rx="14" fill="#c2570c"/>
+<text class="k w" x="292" y="85" text-anchor="middle">Collecting</text>
+<rect x="22" y="108" width="172" height="90" rx="14" fill="#e8f0ff" stroke="#2563eb" stroke-width="1.500"/>
+<circle cx="48" cy="133" r="15" fill="#2563eb"/><path transform="translate(39.0 124.0) scale(0.750)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.5-6 8-6s8 2 8 6" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="139" style="font-size:16px;font-weight:600">My phone</text>
+<text class="n" x="35" y="167" style="font-size:14px">opens the page&#x27;s web</text>
+<text class="n" x="35" y="187" style="font-size:14px">address</text>
+<rect x="22" y="256" width="172" height="90" rx="14" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
+<circle cx="48" cy="281" r="15" fill="#7c3aed"/><path transform="translate(39.0 272.0) scale(0.750)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="287" style="font-size:16px;font-weight:600">Cloudflare</text>
+<text class="n" x="35" y="315" style="font-size:14px">Access: checks it&#x27;s me</text>
+<text class="n" x="35" y="335" style="font-size:14px">Tunnel: sends me on</text>
+<rect x="22" y="404" width="172" height="90" rx="14" fill="#fff0e2" stroke="#c2570c" stroke-width="1.500"/>
+<circle cx="48" cy="429" r="15" fill="#c2570c"/><path transform="translate(39.0 420.0) scale(0.750)" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="435" style="font-size:16px;font-weight:600">cloudflared</text>
+<text class="n" x="35" y="463" style="font-size:14px">holds the tunnel open</text>
+<text class="n" x="35" y="483" style="font-size:14px">to Cloudflare</text>
+<rect x="22" y="552" width="172" height="90" rx="14" fill="#e6f8ec" stroke="#15803d" stroke-width="1.500"/>
+<circle cx="48" cy="577" r="15" fill="#15803d"/><path transform="translate(39.0 568.0) scale(0.750)" d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="583" style="font-size:16px;font-weight:600">Web server</text>
+<text class="n" x="35" y="611" style="font-size:14px">checks the login pass,</text>
+<text class="n" x="35" y="631" style="font-size:14px">builds the stats page</text>
+<rect x="206" y="108" width="172" height="90" rx="14" fill="#fff6d6" stroke="#a16207" stroke-width="1.500"/>
+<circle cx="232" cy="133" r="15" fill="#a16207"/><path transform="translate(223.0 124.0) scale(0.750)" d="M8 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h9M18 12v4M15 12v3" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="139" style="font-size:16px;font-weight:600">Sign-in</text>
+<text class="n" x="219" y="167" style="font-size:14px">Microsoft, Xbox Live,</text>
+<text class="n" x="219" y="187" style="font-size:14px">XSTS, then Halo</text>
+<rect x="206" y="256" width="172" height="90" rx="14" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
+<circle cx="232" cy="281" r="15" fill="#7c3aed"/><path transform="translate(223.0 272.0) scale(0.750)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="287" style="font-size:16px;font-weight:600">Halo APIs</text>
+<text class="n" x="219" y="315" style="font-size:14px">one for MCC and</text>
+<text class="n" x="219" y="335" style="font-size:14px">one for Infinite</text>
+<rect x="206" y="404" width="172" height="154" rx="14" fill="#fff0e2" stroke="#c2570c" stroke-width="1.500"/>
+<circle cx="232" cy="429" r="15" fill="#c2570c"/><path transform="translate(223.0 420.0) scale(0.750)" d="M4 12a8 8 0 0 1 14-5.300L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.300L4 15M4 20v-5h5" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="435" style="font-size:16px;font-weight:600">Collector</text>
+<text class="n" x="219" y="463" style="font-size:14px">wakes up every two</text>
+<text class="n" x="219" y="483" style="font-size:14px">hours, asks Halo for</text>
+<text class="n" x="219" y="503" style="font-size:14px">my latest matches,</text>
+<text class="n" x="219" y="523" style="font-size:14px">and saves the ones</text>
+<text class="n" x="219" y="543" style="font-size:14px">it hasn&#x27;t seen yet</text>
+<rect x="22" y="700" width="356" height="92" rx="14" fill="#e0f7f7" stroke="#0f7f86" stroke-width="1.500"/>
+<circle cx="48" cy="725" r="15" fill="#0f7f86"/><path transform="translate(39.0 716.0) scale(0.750)" d="M4 6c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zM4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="71" y="731" style="font-size:16px;font-weight:600">Database</text>
+<text class="n" x="35" y="759" style="font-size:14px">SQLite, with every match saved so far.</text>
+<text class="n" x="35" y="779" style="font-size:14px">Copied to a backup once a day</text>
+<path d="M378 450L396 450L396 153L380 153" fill="none" stroke="#c2570c" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M378 450L396 450L396 153L380 153" fill="none" stroke="#c2570c" stroke-width="3.500"/>
+<g transform="translate(380 153) rotate(90)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#c2570c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="396" cy="301" r="13" fill="#c2570c" stroke="#fff" stroke-width="2"/><text class="b w" x="396" y="306.5" text-anchor="middle">1</text>
+<path d="M292 404L292 348" fill="none" stroke="#c2570c" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M292 404L292 348" fill="none" stroke="#c2570c" stroke-width="3.500"/>
+<g transform="translate(292 348) rotate(180)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#c2570c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="292" cy="374" r="13" fill="#c2570c" stroke="#fff" stroke-width="2"/><text class="b w" x="292" y="379.5" text-anchor="middle">2</text>
+<path d="M292 558L292 698" fill="none" stroke="#c2570c" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M292 558L292 698" fill="none" stroke="#c2570c" stroke-width="3.500"/>
+<g transform="translate(292 698) rotate(0)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#c2570c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="292" cy="626" r="13" fill="#c2570c" stroke="#fff" stroke-width="2"/><text class="b w" x="292" y="631.5" text-anchor="middle">3</text>
+<path d="M108 198L108 254" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M108 198L108 254" fill="none" stroke="#2563eb" stroke-width="3.500"/>
+<g transform="translate(108 254) rotate(0)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="108" cy="224" r="13" fill="#2563eb" stroke="#fff" stroke-width="2"/><text class="b w" x="108" y="229.5" text-anchor="middle">4</text>
+<path d="M108 346L108 402" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M108 346L108 402" fill="none" stroke="#2563eb" stroke-width="3.500"/>
+<g transform="translate(108 402) rotate(0)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="108" cy="372" r="13" fill="#2563eb" stroke="#fff" stroke-width="2"/><text class="b w" x="108" y="377.5" text-anchor="middle">5</text>
+<path d="M108 494L108 550" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M108 494L108 550" fill="none" stroke="#2563eb" stroke-width="3.500"/>
+<g transform="translate(108 550) rotate(0)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="108" cy="520" r="13" fill="#2563eb" stroke="#fff" stroke-width="2"/><text class="b w" x="108" y="525.5" text-anchor="middle">6</text>
+<path d="M108 642L108 698" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round" opacity=".35"/>
+<path class="flow" d="M108 642L108 698" fill="none" stroke="#2563eb" stroke-width="3.500"/>
+<g transform="translate(108 698) rotate(0)"><path d="M-7 -10L0 -1L7 -10" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="108" cy="668" r="13" fill="#2563eb" stroke="#fff" stroke-width="2"/><text class="b w" x="108" y="673.5" text-anchor="middle">7</text>
+<text class="c" x="210.0" y="862" text-anchor="middle">The two sides only meet at the database,</text>
+<text class="c" x="210.0" y="883" text-anchor="middle">so the web server never talks to Halo.</text>
+</svg>

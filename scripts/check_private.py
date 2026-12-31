@@ -23,6 +23,7 @@ RULES = {
 PUBLIC_DOCS = (
     "developers.cloudflare.com", "docs.docker.com", "docs.python.org", "docs.github.com",
     "www.rfc-editor.org", "www.sqlite.org", "www.postgresql.org", "developer.mozilla.org",
+    "en.wikipedia.org", "learn.microsoft.com",
 )
 SAFE_IPS = re.compile(r"127\.0\.0\.1|0\.0\.0\.0|192\.0\.2\.\d+|198\.51\.100\.\d+|203\.0\.113\.\d+")
 

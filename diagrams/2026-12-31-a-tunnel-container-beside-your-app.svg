@@ -1,38 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 562" width="420" height="562" role="img" aria-label="How a visit reaches the app">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 734" width="420" height="734" role="img" aria-label="How visitors get past your router">
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#172033}
-.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#4b5a72}.k{font-size:15px;font-weight:600}.w{fill:#fff}
+.t{font-size:21px;font-weight:700}.l{font-size:19px;font-weight:600}.n{font-size:15px;fill:#4b5a72}.k{font-size:15px;font-weight:600}.w{fill:#fff}.c{font-size:16px;font-weight:600}.b{font-size:15px;font-weight:700}
 .flow{stroke-dasharray:3 11;stroke-linecap:round;animation:f 1.4s linear infinite}
 @keyframes f{to{stroke-dashoffset:-28}}@media(prefers-reduced-motion:reduce){.flow{animation:none}}</style><defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#eef4ff"/></linearGradient>
 <linearGradient id="hot" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2563eb"/><stop offset="1" stop-color="#7c3aed"/></linearGradient>
 <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#7c93bd" opacity=".22"/></pattern>
 </defs>
-<rect x="1" y="1" width="418" height="560" rx="22" fill="url(#bg)" stroke="#c9d6ec"/>
-<rect x="1" y="1" width="418" height="560" rx="22" fill="url(#dots)"/>
-<text class="t" x="210.0" y="44" text-anchor="middle">How a visit reaches the app</text>
-<path d="M210.0 142V201" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 142V201" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
-<path d="M203.0 193L210.0 202L217.0 193" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M210.0 272V331" fill="none" stroke="#5b4bea" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 272V331" fill="none" stroke="#5b4bea" stroke-width="3.500"/>
-<path d="M203.0 323L210.0 332L217.0 323" fill="none" stroke="#5b4bea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M210.0 402V461" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 402V461" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
-<path d="M203.0 453L210.0 462L217.0 453" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="32" y="74" width="356" height="68" rx="16" fill="#e8f0ff" stroke="#2563eb" stroke-width="1.500"/>
-<circle cx="70" cy="108.0" r="22" fill="#2563eb"/><path transform="translate(57.0 95.0) scale(1.083)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.5-6 8-6s8 2 8 6" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="l" x="106" y="104.0">Visitor</text>
-<text class="n" x="106" y="126.0">opens your web address</text>
-<rect x="175.0" y="156.0" width="70.0" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="175.0" text-anchor="middle">HTTPS</text>
-<rect x="32" y="204" width="356" height="68" rx="16" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
-<circle cx="70" cy="238.0" r="22" fill="#7c3aed"/><path transform="translate(57.0 225.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="l" x="106" y="234.0">Tunnel provider</text>
-<text class="n" x="106" y="256.0">answers for that address</text>
-<rect x="103.6" y="286.0" width="212.8" height="28" rx="14" fill="url(#hot)" stroke="none"/><text class="k w" x="210.0" y="305.0" text-anchor="middle">tunnel, dialed outward</text>
-<rect x="32" y="334" width="356" height="68" rx="16" fill="#fff0e2" stroke="#c2570c" stroke-width="1.500"/>
-<circle cx="70" cy="368.0" r="22" fill="#c2570c"/><path transform="translate(57.0 355.0) scale(1.083)" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="l" x="106" y="364.0">Tunnel container</text>
-<text class="n" x="106" y="386.0">dials out, opens no ports</text>
-<rect x="128.8" y="416.0" width="162.4" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="435.0" text-anchor="middle">HTTP to web:8080</text>
-<rect x="32" y="464" width="356" height="68" rx="16" fill="#e6f8ec" stroke="#15803d" stroke-width="1.500"/>
-<circle cx="70" cy="498.0" r="22" fill="#15803d"/><path transform="translate(57.0 485.0) scale(1.083)" d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
-<text class="l" x="106" y="494.0">App container</text>
-<text class="n" x="106" y="516.0">found by its service name</text>
+<rect x="1" y="1" width="418" height="732" rx="22" fill="url(#bg)" stroke="#c9d6ec"/>
+<rect x="1" y="1" width="418" height="732" rx="22" fill="url(#dots)"/>
+<text class="t" x="210.0" y="44" text-anchor="middle">How visitors get past your router</text>
+<rect x="16" y="362" width="388" height="296" rx="20" fill="#172033" fill-opacity=".045" stroke="#4b5a72" stroke-width="1.500" stroke-dasharray="6 5"/>
+<path d="M210.0 148V207" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 148V207" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
+<path d="M203.0 199L210.0 208L217.0 199" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 300V359" fill="none" stroke="#5b4bea" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 300V359" fill="none" stroke="#5b4bea" stroke-width="3.500"/>
+<path d="M210.0 358V399" fill="none" stroke="#5b4bea" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 358V399" fill="none" stroke="#5b4bea" stroke-width="3.500"/>
+<path d="M203.0 391L210.0 400L217.0 391" fill="none" stroke="#5b4bea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210.0 492V551" fill="none" stroke="#7b8dab" stroke-width="2" opacity=".35"/><path class="flow" d="M210.0 492V551" fill="none" stroke="#7b8dab" stroke-width="3.500"/>
+<path d="M203.0 543L210.0 552L217.0 543" fill="none" stroke="#7b8dab" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="70" width="356" height="78" rx="16" fill="#e8f0ff" stroke="#2563eb" stroke-width="1.500"/>
+<circle cx="70" cy="109.0" r="22" fill="#2563eb"/><path transform="translate(57.0 96.0) scale(1.083)" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c0-4 3.5-6 8-6s8 2 8 6" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="105">Visitor</text>
+<circle cx="41" cy="79" r="13" fill="#fff" stroke="#2563eb" stroke-width="2"/><text class="b" x="41" y="84.5" text-anchor="middle">1</text>
+<text class="n" x="106" y="127">opens your web address</text>
+<rect x="133.0" y="162.0" width="154.0" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="181.0" text-anchor="middle">asks for a page</text>
+<rect x="32" y="210" width="356" height="90" rx="16" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
+<circle cx="70" cy="255.0" r="22" fill="#7c3aed"/><path transform="translate(57.0 242.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="240">Tunnel provider</text>
+<circle cx="41" cy="219" r="13" fill="#fff" stroke="#7c3aed" stroke-width="2"/><text class="b" x="41" y="224.5" text-anchor="middle">2</text>
+<text class="n" x="106" y="262">your web address leads here,</text>
+<text class="n" x="106" y="283">not to your home</text>
+<rect x="99.4" y="314.0" width="221.2" height="28" rx="14" fill="url(#hot)" stroke="none"/><text class="k w" x="210.0" y="333.0" text-anchor="middle">sent down the open line</text>
+<text class="k" x="32" y="387">Behind your router</text>
+<rect x="32" y="402" width="356" height="90" rx="16" fill="#fff0e2" stroke="#c2570c" stroke-width="1.500"/>
+<circle cx="70" cy="447.0" r="22" fill="#c2570c"/><path transform="translate(57.0 434.0) scale(1.083)" d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="432">Tunnel program</text>
+<circle cx="41" cy="411" r="13" fill="#fff" stroke="#c2570c" stroke-width="2"/><text class="b" x="41" y="416.5" text-anchor="middle">3</text>
+<text class="n" x="106" y="454">called the provider first, and</text>
+<text class="n" x="106" y="475">keeps that line open</text>
+<rect x="120.4" y="506.0" width="179.2" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="525.0" text-anchor="middle">passed to your app</text>
+<rect x="32" y="554" width="356" height="90" rx="16" fill="#e6f8ec" stroke="#15803d" stroke-width="1.500"/>
+<circle cx="70" cy="599.0" r="22" fill="#15803d"/><path transform="translate(57.0 586.0) scale(1.083)" d="M3 5h18v14H3zM3 9h18M6 7h.01M9 7h.01" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
+<text class="l" x="106" y="584">Your app</text>
+<circle cx="41" cy="563" r="13" fill="#fff" stroke="#15803d" stroke-width="2"/><text class="b" x="41" y="568.5" text-anchor="middle">4</text>
+<text class="n" x="106" y="606">answers, and the reply goes</text>
+<text class="n" x="106" y="627">back the same way</text>
+<text class="c" x="210.0" y="692" text-anchor="middle">Your router never has to let anyone in,</text>
+<text class="c" x="210.0" y="713" text-anchor="middle">because the call started from inside.</text>
 </svg>
