@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 220" role="img" aria-label="Unique visitors a day, last 30 days. Highest: 0." font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12">
+<rect width="760" height="220" rx="8" fill="#191919"/>
+<text x="16" y="26" font-size="14" font-weight="600" fill="#efefef">Unique visitors a day</text>
+<line x1="44" x2="744" y1="190.0" y2="190.0" stroke="#383838"/>
+<text x="36" y="194.0" text-anchor="end" fill="#9c9c9c">0</text>
+<line x1="44" x2="744" y1="118.0" y2="118.0" stroke="#383838"/>
+<text x="36" y="122.0" text-anchor="end" fill="#9c9c9c">2</text>
+<line x1="44" x2="744" y1="46.0" y2="46.0" stroke="#383838"/>
+<text x="36" y="50.0" text-anchor="end" fill="#9c9c9c">4</text>
+<text x="79.0" y="210" text-anchor="middle" fill="#9c9c9c">Dec 3</text>
+<text x="242.3" y="210" text-anchor="middle" fill="#9c9c9c">Dec 10</text>
+<text x="405.7" y="210" text-anchor="middle" fill="#9c9c9c">Dec 17</text>
+<text x="569.0" y="210" text-anchor="middle" fill="#9c9c9c">Dec 24</text>
+<text x="732.3" y="210" text-anchor="middle" fill="#9c9c9c">Dec 31</text>
+<text x="380.0" y="106.0" text-anchor="middle" fill="#9c9c9c">No visitors counted yet</text>
+</svg>
