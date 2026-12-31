@@ -19,7 +19,7 @@
 <rect x="32" y="74" width="356" height="68" rx="16" fill="#f2ebff" stroke="#7c3aed" stroke-width="1.500"/>
 <circle cx="70" cy="108.0" r="22" fill="#7c3aed"/><path transform="translate(57.0 95.0) scale(1.083)" d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.6 4.2 4.2 0 0 0 7 18z" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
 <text class="l" x="106" y="104.0">Login proxy</text>
-<text class="n" x="106" y="126.0">adds a signed pass</text>
+<text class="n" x="106" y="126.0">signs you in, adds a pass</text>
 <rect x="137.2" y="156.0" width="145.6" height="28" rx="14" fill="#ffffff" stroke="#b9c6dc"/><text class="k" x="210.0" y="175.0" text-anchor="middle">request + pass</text>
 <rect x="32" y="204" width="356" height="68" rx="16" fill="#fff6d6" stroke="#a16207" stroke-width="1.500"/>
 <circle cx="70" cy="238.0" r="22" fill="#a16207"/><path transform="translate(57.0 225.0) scale(1.083)" d="M12 3l8 3v6c0 5-3.4 8-8 9-4.600-1-8-4-8-9V6zM8.500 12l2.500 2.500 4.500-5" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/>
