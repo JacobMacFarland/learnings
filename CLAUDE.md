@@ -32,6 +32,8 @@ This repository is public, and that includes its branches and pull requests.
 Write the way you'd explain it to a friend who's learning this.
 
 - Say "you" and "your app", use contractions, and explain any jargon in a few words.
+- The title and summary have to make sense to someone who's never heard the terms. The summary is one sentence of at most 120 characters, saying what the reader gets out of it.
+- The README only lists links, newest first, with the date added and that summary. Diagrams stay on the pages.
 - Say who does what: "the tunnel makes the call", not "the connection is initiated".
 - Make each point once. Leave out slogans, summaries, and bold labels on every bullet.
 - Keep facts, code and warnings exact. Simpler never means less correct.

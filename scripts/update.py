@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Rebuild the generated parts of README.md: the newest learning and the index."""
+"""Rebuild the generated parts of README.md: links to every learning, newest first, with the date and a one-line summary."""
 
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,14 +23,15 @@ def pages():
         summary = re.search(r"^> (.+)$", text, re.M)
         if not (title and diagram and summary and (ROOT / diagram[1]).exists()):
             sys.exit(f"{path.relative_to(ROOT)}: needs a '# title', a '> one-line summary' and its diagram")
+        if len(summary[1]) > 120:
+            sys.exit(f"{path.relative_to(ROOT)}: the summary is {len(summary[1])} characters. Keep it to one line of 120 or less")
         found.append(
             {
                 "date": match[1],
-                "topic": path.parent.name,
+                "added": f"{date.fromisoformat(match[1]):%b} {int(match[1][8:])}, {match[1][:4]}",
                 "path": path.relative_to(ROOT).as_posix(),
                 "title": title[1],
                 "summary": summary[1],
-                "diagram": f'<img src="{diagram[1]}" width="420" alt="{diagram[2]}">',
             }
         )
     return sorted(sorted(found, key=lambda p: p["title"]), key=lambda p: p["date"], reverse=True)
@@ -45,20 +47,8 @@ def fill(readme, name, body):
 def main():
     readme = (ROOT / "README.md").read_text()
     every = pages()
-    newest = every[0]
-    readme = fill(
-        readme,
-        "newest",
-        f"""<h3 align="center"><a href="{newest['path']}">{newest['title']}</a></h3>
-<p align="center"><a href="{newest['path']}">{newest['diagram']}</a></p>
-<p align="center">{newest['summary']}</p>""",
-    )
-    index = []
-    for topic in sorted({p["topic"] for p in every}):
-        index.append(f"### {topic.replace('-', ' ').capitalize()}\n")
-        index += [f"- **[{p['title']}]({p['path']})**<br>{p['summary']}" for p in every if p["topic"] == topic]
-        index.append("")
-    readme = fill(readme, "index", "\n".join(index).rstrip())
+    index = [f"- **[{p['title']}]({p['path']})** · {p['added']}<br>{p['summary']}" for p in every]
+    readme = fill(readme, "index", "\n".join(index))
     (ROOT / "README.md").write_text(readme)
 
 

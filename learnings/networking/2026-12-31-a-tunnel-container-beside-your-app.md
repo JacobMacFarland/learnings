@@ -1,10 +1,10 @@
 # Put a home app online without opening a port
 
-> Run a small tunnel container next to your app. It calls out to the tunnel provider, and visitors come back through that same connection.
+> A small container next to your app makes the connection, so visitors can reach it without you touching your router.
 
 <p align="center"><img src="../../diagrams/2026-12-31-a-tunnel-container-beside-your-app.svg" width="420" alt="A visitor reaches the tunnel provider over HTTPS. The visit comes down a tunnel to the tunnel container, then over HTTP to the app container."></p>
 
-Your router won't let strangers in, but it does let you call out. So the tunnel makes the call, from inside your network. You don't have to open a port, and your home address stays out of public DNS.
+Your router won't let strangers in, but it does let you call out. So you run a small tunnel container next to your app, and it calls out to a tunnel provider. Visitors come back through that same connection. You don't have to open a port, and your home address stays out of public DNS.
 
 ## The Docker part
 

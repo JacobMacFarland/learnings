@@ -1,7 +1,7 @@
 {
   "title": "The app checks for itself",
   "steps": [
-    {"icon": "cloud", "label": "Login proxy", "note": "adds a signed pass"},
+    {"icon": "cloud", "label": "Login proxy", "note": "signs you in, adds a pass"},
     {"icon": "shield", "label": "Your app", "note": "is the pass real, and for me?"}
   ],
   "links": ["request + pass"],

@@ -1,10 +1,12 @@
-# Check the login pass, even behind a login proxy
+# Have your app check who's logged in, too
 
-> A login proxy only protects your app if every request goes through it. Have the app check the pass too, and one wrong setting won't make it public.
+> If the login in front of your app ever gets turned off by mistake, this keeps strangers out.
 
-<p align="center"><img src="../../diagrams/2026-12-31-check-the-login-pass-yourself.svg" width="420" alt="A login proxy adds a signed pass. The app checks it, then shows the page or refuses."></p>
+<p align="center"><img src="../../diagrams/2026-12-31-check-the-login-pass-yourself.svg" width="420" alt="You log in and get a signed pass. Your app checks the pass, then shows the page or turns you away."></p>
 
-A login proxy signs people in, then passes their requests to your app with a signed token (a JWT) in a header. It's tempting to stop there. But if someone turns off the login rule, or finds a way around the proxy, your app has no idea.
+A login proxy is a service that sits in front of your app and makes people sign in. Once they have, it sends their requests on to your app with a signed pass (a token called a JWT) that shows they logged in.
+
+It's tempting to stop there. But if someone turns the login off, or finds a way around it, your app can't tell. It'll let anyone in unless it checks the pass itself.
 
 ## What to check
 
